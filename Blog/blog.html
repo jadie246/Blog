@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog - Vu Ngoc (Jade)</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-code"></i>
+          <span>Vu Ngoc - Jade</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="blog.html" class="nav-link active">Blog</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+          <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <section class="page-header">
+        <div class="container">
+          <h1 class="page-title">
+            <i class="fas fa-blog"></i>
+            My Blog
+          </h1>
+          <p class="page-subtitle">
+            Thoughts, tutorials, and insights about technology
+          </p>
+        </div>
+      </section>
+
+      <section class="blog-content">
+        <div class="container">
+          <div class="blog-controls">
+            <div class="search-box">
+              <i class="fas fa-search"></i>
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search posts..."
+              />
+            </div>
+            <div class="filter-tags" id="filterTags">
+              <!-- Tags will be loaded dynamically -->
+            </div>
+          </div>
+
+          <div class="blog-grid" id="blogGrid">
+            <!-- Blog posts will be loaded dynamically -->
+          </div>
+
+          <div class="blog-pagination" id="pagination">
+            <!-- Pagination will be added here -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Blog Post Modal -->
+      <div class="modal" id="postModal">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button class="modal-close" id="modalClose">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+          <div class="modal-body" id="modalBody">
+            <!-- Post content will be loaded here -->
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <div class="footer-logo">
+              <i class="fas fa-code"></i>
+              <span>Jade</span>
+            </div>
+            <p>Building the future, one line of code at a time.</p>
+          </div>
+          <div class="footer-links">
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" class="social-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="mailto:alex@example.com" class="social-link">
+                <i class="fas fa-envelope"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i class="fas fa-rss"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="currentYear"></span> Jade. Made with
+            <i class="fas fa-heart"></i> and lots of boba.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

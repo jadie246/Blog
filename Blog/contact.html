@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Vu Ngoc (Jade)</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-code"></i>
+          <span>Vu Ngoc - Jade</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+          <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <section class="page-header">
+        <div class="container">
+          <h1 class="page-title">
+            <i class="fas fa-envelope"></i>
+            Get In Touch
+          </h1>
+          <p class="page-subtitle">
+            Let's connect and build something amazing together
+          </p>
+        </div>
+      </section>
+
+      <section class="contact-content">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="contact-card">
+                <h2>
+                  <i class="fas fa-heart"></i>
+                  Let's Connect!
+                </h2>
+                <p>
+                  I'm always excited to connect with fellow developers,
+                  potential collaborators, or anyone interested in technology.
+                  Whether you have a project idea, want to discuss the latest
+                  tech trends, or just want to say hello, I'd love to hear from
+                  you!
+                </p>
+                <p>
+                  Feel free to reach out through any of the channels below, and
+                  I'll get back to you as soon as possible.
+                </p>
+              </div>
+
+              <div class="contact-methods">
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                  <div class="method-content">
+                    <h3>Email</h3>
+                    <p>vngoc24102204@gmail.com</p>
+                    <a
+                      href="mailto:vngoc24102204@gmail.com.com"
+                      class="method-link"
+                      >Send Email</a
+                    >
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <i class="fab fa-linkedin"></i>
+                  </div>
+                  <div class="method-content">
+                    <h3>LinkedIn</h3>
+                    <p>Connect with me professionally</p>
+                    <a
+                      href=""
+                      target="_blank"
+                      class="method-link"
+                      >View Profile</a
+                    >
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <i class="fab fa-github"></i>
+                  </div>
+                  <div class="method-content">
+                    <h3>GitHub</h3>
+                    <p>Check out my code and projects</p>
+                    <a
+                      href="https://github.com/jadie246"
+                      target="_blank"
+                      class="method-link"
+                      >View GitHub</a
+                    >
+                  </div>
+                </div>
+
+                <div class="contact-method">
+                  <div class="method-icon">
+                    <i class="fab fa-twitter"></i>
+                  </div>
+                  <div class="method-content">
+                    <h3>Twitter</h3>
+                    <p>Follow me for tech updates</p>
+                    <a
+                      href=""
+                      target="_blank"
+                      class="method-link"
+                      >Follow Me</a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-container">
+              <div class="contact-card">
+                <h2>
+                  <i class="fas fa-paper-plane"></i>
+                  Send Me a Message
+                </h2>
+                <form class="contact-form" id="contactForm">
+                  <div class="form-group">
+                    <label for="name">
+                      <i class="fas fa-user"></i>
+                      Your Name
+                    </label>
+                    <input type="text" id="name" name="name" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="email">
+                      <i class="fas fa-envelope"></i>
+                      Your Email
+                    </label>
+                    <input type="email" id="email" name="email" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="subject">
+                      <i class="fas fa-tag"></i>
+                      Subject
+                    </label>
+                    <select id="subject" name="subject" required>
+                      <option value="">Select a subject</option>
+                      <option value="collaboration">
+                        Collaboration Opportunity
+                      </option>
+                      <option value="job">Job Opportunity</option>
+                      <option value="question">Technical Question</option>
+                      <option value="feedback">Feedback</option>
+                      <option value="other">Other</option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="message">
+                      <i class="fas fa-comment"></i>
+                      Your Message
+                    </label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="6"
+                      required
+                      placeholder="Tell me about your project, question, or just say hello!"
+                    ></textarea>
+                  </div>
+
+                  <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i>
+                    Send Message
+                  </button>
+                </form>
+
+                <div class="form-success" id="formSuccess">
+                  <i class="fas fa-check-circle"></i>
+                  <h3>Message Sent!</h3>
+                  <p>Thank you for reaching out. I'll get back to you soon!</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="availability">
+        <div class="container">
+          <div class="availability-card">
+            <div class="availability-content">
+              <h2>
+                <i class="fas fa-calendar-check"></i>
+                Current Availability
+              </h2>
+              <p>
+                I'm currently
+                <span class="status-available">available</span> for freelance
+                projects and collaboration opportunities. Looking for full-time
+                positions starting Summer 2025.
+              </p>
+              <div class="availability-details">
+                <div class="detail">
+                  <i class="fas fa-clock"></i>
+                  <span>Response Time: Within 24 hours</span>
+                </div>
+                <div class="detail">
+                  <i class="fas fa-globe"></i>
+                  <span>Timezone: PST (UTC-8)</span>
+                </div>
+                <div class="detail">
+                  <i class="fas fa-briefcase"></i>
+                  <span>Open to: Freelance, Full-time, Internships</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <div class="footer-logo">
+              <i class="fas fa-code"></i>
+              <span>Jade</span>
+            </div>
+            <p>Building the future, one line of code at a time.</p>
+          </div>
+          <div class="footer-links">
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" class="social-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="mailto:jadiejadie.246@gmail.com" class="social-link">
+                <i class="fas fa-envelope"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i class="fas fa-rss"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="currentYear"></span> Jade. Made with
+            <i class="fas fa-heart"></i> and lots of boba.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

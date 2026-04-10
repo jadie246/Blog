@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects - Vu Ngoc (Jade)</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-code"></i>
+          <span>Vu Ngoc - Jade</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="blog.html" class="nav-link">Blog</a></li>
+          <li><a href="projects.html" class="nav-link active">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-controls">
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+          <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <main class="main-content">
+      <section class="page-header">
+        <div class="container">
+          <h1 class="page-title">
+            <i class="fas fa-code"></i>
+            My Projects
+          </h1>
+          <p class="page-subtitle">A showcase of my work and experiments</p>
+        </div>
+      </section>
+
+      <section class="projects-content">
+        <div class="container">
+          <div class="projects-grid">
+            <div class="project-card">
+              <div class="project-image">
+                <img
+                  src="https://images.pexels.com/photos/270348/pexels-photo-270348.jpeg?w=400&h=250&fit=crop"
+                  alt="Social Threat Intelligence"
+                />
+                <div class="project-overlay">
+                  <div class="project-links">
+                    <a
+                      href="https://github.com/jadie246/Social_Threat_Intelligence"
+                      target="_blank"
+                      class="project-link"
+                    >
+                      <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" target="_blank" class="project-link">
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="project-content">
+                <h3>Social Threat Intelligence</h3>
+                <p>
+                  A full-stack application that leverages social media data to
+                  identify and mitigate potential threats. Built with React,
+                  Node.js, and MongoDB.
+                </p>
+                <div class="project-tags">
+                  <span class="tag">React</span>
+                  <span class="tag">Node.js</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Additional project cards can be added here -->
+      <section class="github-stats">
+        <div class="container">
+          <h2 class="section-title">
+            <i class="fab fa-github"></i>
+            GitHub Activity
+          </h2>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <i class="fas fa-code-branch"></i>
+              <div class="stat-content">
+                <h3>...</h3>
+                <p>Repositories</p>
+              </div>
+            </div>
+            <div class="stat-card">
+              <i class="fas fa-star"></i>
+              <div class="stat-content">
+                <h3>...</h3>
+                <p>Stars Earned</p>
+              </div>
+            </div>
+            <div class="stat-card">
+              <i class="fas fa-users"></i>
+              <div class="stat-content">
+                <h3>...</h3>
+                <p>Followers</p>
+              </div>
+            </div>
+            <div class="stat-card">
+              <i class="fas fa-code"></i>
+              <div class="stat-content">
+                <h3>...</h3>
+                <p>Commits</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-info">
+            <div class="footer-logo">
+              <i class="fas fa-code"></i>
+              <span>Jade</span>
+            </div>
+            <p>Building the future, one line of code at a time.</p>
+          </div>
+          <div class="footer-links">
+            <div class="social-links">
+              <a href="https://github.com" target="_blank" class="social-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                class="social-link"
+              >
+                <i class="fab fa-linkedin"></i>
+              </a>
+              <a href="mailto:alex@example.com" class="social-link">
+                <i class="fas fa-envelope"></i>
+              </a>
+              <a href="#" class="social-link">
+                <i class="fas fa-rss"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; <span id="currentYear"></span> Jade. Made with
+            <i class="fas fa-heart"></i> and lots of boba.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
